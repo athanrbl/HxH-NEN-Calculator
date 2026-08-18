@@ -1,24 +1,14 @@
 # hxh-unchained-calculator
 
-## Project setup
-```
-npm install
-```
+A calculator written for a Hunter x Hunter themed roleplay.
+Created to allow for easy NEN calculations.
 
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
+## [Roleplay Link](https://disboard.org/server/join/1536202814538391594)
 
-### Compiles and minifies for production
-```
-npm run build
-```
+## Features
 
-### Lints and fixes files
-```
-npm run lint
-```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+- [ ] Calculate strength multiplier based on AP
+- [ ] Calculate defence multiplier based on DP
+- [ ] Calculate speed of projectile, based on strength multiplier
+- [x] Calculate speed of Teleport Coin
+- [x] Calculate speed of Shooting Star Coin

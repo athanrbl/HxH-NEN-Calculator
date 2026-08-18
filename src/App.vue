@@ -1,18 +1,18 @@
-<template>
-  <img alt="Vue logo" src="./assets/logo.png">
-  <HelloWorld msg="Welcome to Your Vue.js App"/>
-</template>
-
 <script>
-import HelloWorld from './components/HelloWorld.vue'
+import CalculatorPage from './components/CalculatorPage.vue'; 
 
 export default {
   name: 'App',
   components: {
-    HelloWorld
+    CalculatorPage
   }
 }
 </script>
+
+<template>
+  <img alt="Vue logo" src="./assets/HAlogo.png">
+  <CalculatorPage />
+</template>
 
 <style>
 #app {
@@ -21,6 +21,7 @@ export default {
   -moz-osx-font-smoothing: grayscale;
   text-align: center;
   color: #2c3e50;
+  background-color: #dadcdd;
   margin-top: 60px;
 }
 </style>
