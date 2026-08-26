@@ -1,5 +1,5 @@
 const { defineConfig } = require('@vue/cli-service')
 module.exports = defineConfig({
   transpileDependencies: true,
-  publicPath: '/HxH-NEN-Calculator/'
+  base: '/HxH-NEN-Calculator/'
 })
