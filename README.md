@@ -3,7 +3,7 @@
 A calculator written for a Hunter x Hunter themed roleplay.
 Created to allow for easy NEN calculations.
 
-## [Roleplay Link](https://disboard.org/server/join/1536202814538391594)
+## [ROLEPLAY LINK](https://disboard.org/server/join/1536202814538391594)
 
 ## Features
 
